@@ -1,0 +1,39 @@
+{
+  "name": "scroll-saw-bridge-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency 2D BFS floating-island detector, auto-bridge connector, 4-connected Marching Squares tracer & half-pixel EDT pilot drill clearance library for scroll saw fretwork in TypeScript.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kaiyi Lu <https://scrollsawpatterngenerator.com/>",
+  "homepage": "https://scrollsawpatterngenerator.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaiyilu/scroll-saw-bridge-audit.git"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "types": "./src/index.ts",
+  "files": [
+    "src/index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-strip-types test/audit.test.mjs"
+  },
+  "keywords": [
+    "scroll-saw",
+    "woodworking",
+    "fretwork",
+    "stencil",
+    "marching-squares",
+    "distance-transform",
+    "bfs",
+    "geometry",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
